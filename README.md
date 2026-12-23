@@ -34,4 +34,4 @@ Como conductor de VTC, maximizar el ingreso por hora es clave. Este proyecto bus
 2. Ejecutar las celdas en orden.
 
 ## 📬 Contacto
-- [Tu nombre] | [Tu email] | [Tu LinkedIn]
+- Chris Peralta | inmuebleperalta2019@gmail.com | 
