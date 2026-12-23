@@ -1,7 +1,7 @@
 Random Forest con datos reales de mis viajes de VTC en Madrid para predecir la rentabilidad. Con solo 9 observaciones de un fin de semana, el modelo aprendió que la relación precio/distancia es clave y clasificó correctamente un viaje de 6 km a 3,90 € como no rentable. El siguiente paso sería ampliar el dataset a cientos de viajes y validar con matriz de confusión y F1-Score
 
 
-## 📌 Resumen del proyecto
+##  Resumen del proyecto
 Modelo de clasificación (Random Forest) para predecir si un viaje de VTC en Madrid es rentable, a partir de variables operativas como distancia, hora, tiempo de espera, precio y día de la semana.
 
 **Hallazgo principal:** La relación precio/distancia es el factor más determinante para predecir la rentabilidad. Un viaje de 6 km a 3,90 € fue clasificado correctamente como no rentable.
@@ -29,9 +29,9 @@ Como conductor de VTC, maximizar el ingreso por hora es clave. Este proyecto bus
 - No incluye variables externas como clima, tráfico o zonas geográficas detalladas.
 - El modelo es una prueba de concepto; no debe usarse para decisiones operativas sin ampliar los datos.
 
-## 🔧 Cómo reproducirlo
+##  Cómo reproducirlo
 1. Abrir `viajes_findesemana_turnotarde.ipynb` en Google Colab o Jupyter.
 2. Ejecutar las celdas en orden.
 
-## 📬 Contacto
+##  Contacto
 - Chris Peralta | inmuebleperalta2019@gmail.com | 
