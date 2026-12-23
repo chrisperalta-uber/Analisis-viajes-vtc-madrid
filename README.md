@@ -1,1 +1,1 @@
-# Analisis-viajes-vtc-madrid
+Random Forest con datos reales de mis viajes de VTC en Madrid para predecir la rentabilidad. Con solo 9 observaciones de un fin de semana, el modelo aprendió que la relación precio/distancia es clave y clasificó correctamente un viaje de 6 km a 3,90 € como no rentable. El siguiente paso sería ampliar el dataset a cientos de viajes y validar con matriz de confusión y F1-Score
